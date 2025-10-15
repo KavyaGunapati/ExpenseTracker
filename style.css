@@ -1,0 +1,83 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f4f4f4;
+  margin: 0;
+  padding: 20px;
+}
+
+.container {
+  max-width: 400px;
+  margin: auto;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+h1, h3 {
+  text-align: center;
+}
+
+.income-expense {
+  display: flex;
+  justify-content: space-between;
+  margin: 20px 0;
+}
+
+.income-expense div {
+  width: 45%;
+  padding: 10px;
+  background: #e2e2e2;
+  border-radius: 5px;
+  text-align: center;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 20px;
+}
+
+.list li {
+  background: #f9f9f9;
+  padding: 10px;
+  margin: 5px 0;
+  border-right: 5px solid;
+  display: flex;
+  justify-content: space-between;
+}
+
+.list li.plus {
+  border-color: green;
+}
+
+.list li.minus {
+  border-color: red;
+}
+.con{
+  display: flex;
+  gap: 40px;
+
+}
+#search{
+  border-radius: 6px;
+  height: 20px;
+} 
+
+form input {
+  width: 100%;
+  padding: 10px;
+  margin: 5px 0;
+}
+div button{
+  border-radius: 5px;
+}
+form button {
+  width: 100%;
+  padding: 10px;
+  background: #333;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 6px;
+}
